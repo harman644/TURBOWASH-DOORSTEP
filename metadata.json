@@ -1,0 +1,6 @@
+{
+  "name": "TURBOWASH DOORSTEP",
+  "description": "Ultra-premium mobile car wash and luxury auto detailing delivered directly to your doorstep in Patiala, Punjab, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
